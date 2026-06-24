@@ -176,20 +176,7 @@ Bull & Bear Case
 Long-Term Outlook
 Stock Comparison
 
-📁 Repository Structure
-Day16/
-│
-├── day16.md
-├── screenshots/
-│   ├── skill_creation.png
-│   ├── stock_report.png
-│   ├── comparison_report.png
-│
-├── reports/
-│   ├── tcs_report.pdf
-│   ├── reliance_report.pdf
-│
-└── README.md
+
 
 📚 Key Learnings
 Creating reusable AI workflows.
